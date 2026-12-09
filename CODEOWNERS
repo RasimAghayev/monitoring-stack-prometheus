@@ -1,0 +1,38 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Prometheus
+prometheus/ @RasimAghayev
+
+# Alertmanager
+alertmanager/ @RasimAghayev
+
+# Grafana
+grafana/ @RasimAghayev
+
+# Exporters
+exporters/ @RasimAghayev
+
+# Kubernetes
+kubernetes/ @RasimAghayev
+
+# Helm
+helm/ @RasimAghayev
+
+# Docker Compose
+docker-compose/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+docs/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
